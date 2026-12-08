@@ -1,6 +1,0 @@
-{
-  "name": "AlgoTrade IN - Indian Equities & F&O Algo Trading Portal",
-  "description": "Indian equities and F&O strategy research portal with natural-language strategy drafting, historical backtesting, options analytics, virtual trading and administrator-managed market data. Real-money broker execution is not available.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
